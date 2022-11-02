@@ -129,4 +129,13 @@
 extern int lowbit64(uint64_t i);
 extern int highbit64(uint64_t i);
 
+#if !defined(__CHERI__) && !defined(__CHERI_HYBRID__)
+#ifndef __capability
+#define	__capability
+#endif
+#ifndef __cheri_fromcap
+#define	__cheri_fromcap
+#endif
+#endif
+
 #endif /* _SYS_SYSMACROS_H */
