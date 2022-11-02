@@ -81,7 +81,7 @@
 #define	P2NPHASE_TYPED(x, align, type) \
 				(-(type)(x) & ((type)(align) - 1))
 #define	ISP2(x)			(((x) & ((x) - 1)) == 0)
-#define	IS_P2ALIGNED(v, a)	((((uintptr_t)(v)) & ((uintptr_t)(a) - 1)) == 0)
+#define	IS_P2ALIGNED(v, a)	((((ptraddr_t)(v)) & ((ptraddr_t)(a) - 1)) == 0)
 
 /*
  * Typed version of the P2* macros.  These macros should be used to ensure
