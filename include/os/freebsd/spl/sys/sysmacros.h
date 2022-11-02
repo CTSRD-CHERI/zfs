@@ -303,6 +303,13 @@ extern unsigned char bcd_to_byte[256];
 #ifndef copyoutptr
 #define	copyoutptr	copyout
 #endif
+
+#ifndef __capability
+#define	__capability
+#endif
+#ifndef __cheri_fromcap
+#define	__cheri_fromcap
+#endif
 #endif
 
 #ifdef	__cplusplus
