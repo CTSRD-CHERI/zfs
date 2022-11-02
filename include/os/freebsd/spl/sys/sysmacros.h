@@ -310,6 +310,9 @@ extern unsigned char bcd_to_byte[256];
 #ifndef __cheri_fromcap
 #define	__cheri_fromcap
 #endif
+#ifndef PTR2CAP
+#define	PTR2CAP(x)	(x)
+#endif
 #endif
 
 #ifdef	__cplusplus
